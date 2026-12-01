@@ -1,0 +1,33 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit Local Secrets
+.streamlit/secrets.toml
+
+# Local Scratch & Temporary Artifacts
+scratch/
+*.tmp
+*.bak
+*.log
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated Output Images (keep .gitkeep)
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.webp

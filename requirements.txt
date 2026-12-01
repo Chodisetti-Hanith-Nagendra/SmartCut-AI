@@ -1,0 +1,12 @@
+# Core Dependencies for SmartCut AI
+# Visual Computing Mini Project (01AD0504)
+
+streamlit>=1.30.0
+streamlit-image-coordinates>=0.4.0
+rembg>=2.0.50
+onnxruntime>=1.16.0
+pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+opencv-python-headless>=4.8.0
+pymatting>=1.1.0
